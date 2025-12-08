@@ -31,7 +31,7 @@ class BookController {
     static async getBook(req, res) {
         try {
 
-            const bookId = req.params.id;
+            const bookId = req.params.book_id;
 
             const book = await BookModel.getBook(bookId);
 
@@ -109,7 +109,7 @@ class BookController {
     static async updateBook(req, res) {
         try {
 
-            const bookId = req.params.id;
+            const bookId = req.params.book_id;
 
             const book = await BookModel.getBook(bookId);
 
